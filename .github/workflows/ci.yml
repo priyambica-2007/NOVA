@@ -9,9 +9,7 @@ on:
 # The project lives in the Nova/ subdirectory of the repository, so every
 # command must run there.  Without this the dependency install, compile check
 # and pytest collection all target paths that do not exist at the repo root.
-defaults:
-  run:
-    working-directory: Nova
+
 
 jobs:
   test:
